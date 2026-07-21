@@ -1,0 +1,104 @@
+# ==========================
+# Python
+# ==========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ==========================
+# Virtual Environment
+# ==========================
+
+.venv/
+venv/
+env/
+
+# ==========================
+# Environment Variables
+# ==========================
+
+.env
+.env.*
+!.env.example
+
+# ==========================
+# Python Tooling
+# ==========================
+
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyre/
+.hypothesis/
+.tox/
+.nox/
+
+# ==========================
+# Coverage
+# ==========================
+
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# ==========================
+# Build
+# ==========================
+
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ==========================
+# IDE
+# ==========================
+
+.vscode/
+.idea/
+
+# ==========================
+# OS
+# ==========================
+
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Logs
+# ==========================
+
+*.log
+
+# ==========================
+# Docker
+# ==========================
+
+docker-compose.override.yml
+
+# ==========================
+# Local Database
+# ==========================
+
+*.db
+*.sqlite3
+
+# ==========================
+# Temporary Files
+# ==========================
+
+tmp/
+temp/
+
+# ==========================
+# Keep These Files
+# ==========================
+
+!pyproject.toml
+!uv.lock
+!Dockerfile
+!compose.yaml
